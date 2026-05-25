@@ -84,7 +84,7 @@ function ResumeForm() {
         className="bg-gradient-to-br from-white to-blue-50 dark:from-gray-900 dark:to-gray-800 dark:border-gray-700 shadow-lg rounded-2xl px-8 py-10 space-y-6 border border-blue-200"
       >
         <h2 className="text-3xl font-bold text-blue-700 dark:text-white text-center mb-6">
-          🚀 Build Your Resume
+           Build Your Resume
         </h2>
 
         {/* Name */}
